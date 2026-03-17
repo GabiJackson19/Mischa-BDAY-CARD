@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 1</title>
+<!--Googlefont-->
+<link 
+  href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet"
+/>
+<!--Stylesheet-->
+<link href="stylesheet" />
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="card" onclick="openCard()">
+    <div class="outside">
+      <div class="front">
+        <p> Happy Birthday Mish!</p>
+        <div class="cake">
+          <div class="top-layer"></div>
+          <div class="middle-layer"></div>
+          <div class="bottom-layer"></div>
+          <div class="candle"></div>
+        </div>
+      </div>
+      <div class="back">
+  <img src="mischa.jpeg" class="cover-image">
+</div>
+    </div>
+    <div class="inside">
+      <div class="isnide-text">
+      <p> Dear Mischa, Happy happy birthday! I love you so much and can't believe another eyar has already gone by. I am so greatful to have had you by my side in recent years and hope you know how loved and appreciated you are by all those around you. you are one of the smarted, most motivated, wittiest and funniest people I know. Thank you for doing ASMR with me and letting me rant about the silly things. You are an amazing friend, and one i hope you know is truely cherrished. I love you so much and happy birthday meesh. Lots of love Gabi.
+      </p>
+    </div>
+
+<script>
+function openCard() {
+  document.querySelector(".card").classList.toggle("open");
+}
+
+function blowOut() {
+  document.querySelector(".candle").style.display = "none";
+}
+</script>
+    
+</body>
+
